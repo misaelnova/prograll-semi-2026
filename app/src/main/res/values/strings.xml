@@ -1,3 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <string name="app_name">calculadora</string>
+
+    <string-array name="unidades_area">
+        <item>Metro cuadrado</item>
+        <item>Kilometro cuadrado</item>
+        <item>Hectarea</item>
+    </string-array>
+
 </resources>
+<string-array name="unidades_area">
+<item>Metro cuadrado</item>
+<item>Pie cuadrado</item>
+<item>Yarda cuadrada</item>
+<item>Vara cuadrada</item>
+<item>Tarea</item>
+<item>Manzana</item>
+<item>Hectárea</item>
+</string-array>
